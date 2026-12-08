@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "merkez-beyin": {
+      "command": "python",
+      "args": [
+        "-X",
+        "utf8",
+        "<KOD_KLASORU>/mcp_beyin.py"
+      ],
+      "env": {
+        "PYTHONIOENCODING": "utf-8"
+      }
+    }
+  }
+}

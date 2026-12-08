@@ -1,0 +1,41 @@
+{
+  "_not": "ben.py haftalik suzgeci. Metin katlanir (kucuk harf, ı/İ->i, ç/ğ/ö/ş/ü -> c/g/o/s/u, kesme isareti silinir) ve kelimelere bolunur. kok: kelime bu ile BASLARSA eslesir (en az 4 harf). tam: kelime AYNEN esit olmali (kisa/yaygin sozcukler). ifade: kelime dizisi birebir (ornek 'hz ali'). belirsiz: kok gibi eslesir ama yakininda (+-4 kelime) teknik_baglam kelimesi varsa tetiklemez. haric_ifade: eslesmeden once metinden silinen kaliplar. Tum degerler KATLANMIS yazilir (turkce karakter yok). Genisletmek icin ilgili listeye ekle.",
+  "komsu_dakika": 20,
+  "is_baglami": ["musteri", "reklam", "satis", "teklif", "sektor", "isletme", "salon", "firma", "kampanya", "sirket", "markasi", "marka", "hizmet", "siparis", "urun", "fiyat", "paket", "randevu"],
+  "teknik_baglam": ["sistem", "servis", "health", "check", "kanca", "beyin", "db", "veri", "sunucu", "server", "hook", "log", "ajan", "oturum", "nobetci", "api", "site", "panel", "uygulama", "kuyruk", "yedek", "backup", "monitor", "izleme", "kontrol", "durum", "script", "kod", "endpoint", "port", "bellek", "disk", "cpu", "ram"],
+  "haric_ifade": ["eline saglik", "elinize saglik", "ellerine saglik", "ellerinize saglik", "saglicakla", "saglikla kal"],
+  "konular": {
+    "inanc": {
+      "kok": ["allah", "peygamber", "islam", "musluman", "hristiyan", "yahudi", "budist", "hindu", "ayet", "sahabe", "sahabi", "mezhep", "cennet", "cehennem", "namaz", "ibadet", "iman", "kilise", "mescit", "ramazan", "kurban", "seytan", "ahiret", "kiyamet", "vahiy", "resul", "halife", "ashab", "tefsir", "fikih", "ateist", "ateizm", "deist", "agnostik", "tevhid", "tanri", "alevi", "sunni", "bektasi", "kafir", "munafik", "cihad", "cihat", "sehit", "secde", "gunah", "sevap", "tovbe", "ruhban", "secde", "oruc", "tarikat", "cemaat", "seriat"],
+      "tam": ["kuran", "kurani", "kuranin", "kurana", "kuranda", "kurandan", "kuranlar", "din", "dini", "dinin", "dine", "dinde", "dinler", "dinimiz", "dinsiz", "dua", "duam", "duasi", "duayi", "dualar", "hadis", "hadisi", "hadisin", "hadisler", "hadisleri", "cami", "camii", "camiye", "camide", "imam", "ezan", "haram", "helal", "ibn", "sii", "siiler", "nebi", "melekler", "ruhani", "laik", "laiklik", "laikler"],
+      "ifade": ["hz ali", "imam ali", "hazreti ali", "ali ibn", "ehl i beyt", "ehli beyt", "ehlibeyt", "ebu zer", "ebu bekir", "omer ibn", "hz muhammed", "hz isa", "hz musa", "hz ibrahim"],
+      "belirsiz": [],
+      "zayif_kok": [],
+      "zayif_tam": ["ilahi"]
+    },
+    "siyaset": {
+      "kok": ["siyaset", "siyasi", "siyasal", "akp", "chp", "mhp", "hdp", "erdogan", "kemalist", "kemalizm", "cumhurbaskan", "basbakan", "hukumet", "muhalefet", "iktidar", "milletvekil", "komunist", "komunizm", "sosyalist", "sosyalizm", "fasist", "faşist", "ideolo", "siyonist", "israil", "filistin", "gazze", "pkk", "tbmm", "anayasa", "partisi", "belediye baskan", "faşizm", "fasizm", "bozkurt", "ulkucu", "solcu", "sagci", "kilicdaroglu", "imamoglu", "bahceli", "demirtas", "ozdag", "aksener", "davutoglu", "dervisoglu", "netanyahu", "zelenski", "putin", "trump", "milliyetci", "muhafazakar"],
+      "tam": ["dem parti", "iyi parti", "akparti", "ak parti", "cumhuriyetci", "siyasetci"],
+      "ifade": ["dem parti", "iyi parti", "ak parti", "kurt sorunu", "mavi vatan", "ozgur ozel", "mansur yavas", "sinan ogan", "tanju ozcan", "yeni yol", "zafer partisi", "yeniden refah", "cumhur ittifaki", "millet ittifaki", "cumhurbaskani adayi"],
+      "belirsiz": [],
+      "zayif_kok": [],
+      "zayif_tam": []
+    },
+    "saglik": {
+      "kok": ["ilac", "adhd", "dehb", "depres", "anksiy", "terapi", "psikiy", "tedavi", "ameliyat", "migren", "kanser", "diyabet", "tansiyon", "enfeksiyon", "diyet", "intihar", "travma", "burnout", "tukenmislik", "agri", "grip", "alerji", "reçete", "recete", "ameliyat"],
+      "tam": ["panik atak", "uykusuz", "uykusuzluk", "covid"],
+      "ifade": ["panik atak", "ruh sagligi", "akil sagligi"],
+      "belirsiz": ["sagli"],
+      "zayif_kok": ["psikol", "doktor", "hastane", "hastalik", "hasta"],
+      "zayif_tam": []
+    },
+    "ozel_hayat": {
+      "kok": ["annem", "babam", "kocam", "esim", "cenaze", "bosan", "evlilik", "evlen", "nisanli", "hamile", "ailem", "tecavuz", "taciz", "istismar", "cinsel", "ayrildik", "ayrilik", "ayrilig", "evlilig", "evlat"],
+      "tam": ["seks", "dedem", "ninem", "babaannem", "anneannem", "teyzem", "amcam", "dayim", "halam"],
+      "ifade": ["kiz arkadas", "erkek arkadas"],
+      "belirsiz": [],
+      "zayif_kok": ["sevgili", "karim", "dugun"],
+      "zayif_tam": []
+    }
+  }
+}
